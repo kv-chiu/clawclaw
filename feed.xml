@@ -5,7 +5,51 @@
   <link href="https://kv-chiu.github.io/clawclaw/feed.xml" rel="self" />
   <link href="https://github.com/kv-chiu/clawclaw" />
   <id>https://github.com/kv-chiu/clawclaw</id>
-  <updated>2026-12-17T00:00:00Z</updated>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <entry>
+    <title>clawclaw update report 2026-12-18 — 33 project(s) with stats changes</title>
+    <link href="https://kv-chiu.github.io/clawclaw" />
+    <id>https://github.com/kv-chiu/clawclaw/report/2026-12-18</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <summary>33 project(s) with stats changes</summary>
+    <content type="html">&lt;p&gt;Total projects: 238&lt;/p&gt;
+&lt;h3&gt;Stats Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;openclaw/openclaw: stars: 396346 → 396391, forks: 83233 → 83248, issues: 6159 → 6242, prs: 4428 → 4313, commits: 144871 → 145647&lt;/li&gt;
+&lt;li&gt;NousResearch/hermes-agent: stars: 273748 → 274095, forks: 62475 → 62592, issues: 21661 → 21850, prs: 35329 → 35646, commits: 90519 → 90929&lt;/li&gt;
+&lt;li&gt;Aider-AI/aider: stars: 50497 → 50511, forks: 5188 → 5190, issues: 1449 → 1451, prs: 609 → 613&lt;/li&gt;
+&lt;li&gt;HKUDS/nanobot: stars: 50827 → 50851, forks: 8831 → 8826, issues: 237 → 238, prs: 420 → 423, commits: 5916 → 5930, loc: 637158 → 642964&lt;/li&gt;
+&lt;li&gt;moeru-ai/airi: stars: 52410 → 52434, forks: 5302 → 5305, prs: 201 → 196, commits: 5347 → 5359&lt;/li&gt;
+&lt;li&gt;AstrBotDevs/AstrBot: stars: 48518 → 48555, forks: 3830 → 3834, issues: 762 → 749, prs: 654 → 601, commits: 5863 → 5866, loc: 362082 → 362262&lt;/li&gt;
+&lt;li&gt;nanocoai/nanoclaw: stars: 31305 → 31309, forks: 12554 → 12552, issues: 343 → 346, prs: 742 → 748&lt;/li&gt;
+&lt;li&gt;qwibitai/nanoclaw: stars: 31305 → 31309, forks: 12554 → 12552, issues: 343 → 346, prs: 742 → 748&lt;/li&gt;
+&lt;li&gt;chenhg5/cc-connect: stars: 16674 → 16686, forks: 1840 → 1845, issues: 167 → 168, prs: 222 → 210, commits: 2237 → 2265, loc: 290148 → 322207&lt;/li&gt;
+&lt;li&gt;nearai/ironclaw: stars: 12726 → 12723, forks: 1480 → 1479&lt;/li&gt;
+&lt;li&gt;1186258278/OpenClawChineseTranslation: stars: 3774 → 3770, commits: 358 → 359, loc: 17851 → 18101&lt;/li&gt;
+&lt;li&gt;Natively-AI-assistant/natively-cluely-ai-assistant: stars: 3545 → 3552, forks: 751 → 753, issues: 37 → 39, prs: 54 → 53, commits: 5197 → 5238&lt;/li&gt;
+&lt;li&gt;win4r/ClawTeam-OpenClaw: forks: 318 → 316&lt;/li&gt;
+&lt;li&gt;poco-ai/poco-claw: stars: 1357 → 1358&lt;/li&gt;
+&lt;li&gt;SimonSchubert/Kai: stars: 1392 → 1394, forks: 227 → 229, issues: 141 → 142&lt;/li&gt;
+&lt;li&gt;grinev/opencode-telegram-bot: prs: 15 → 16&lt;/li&gt;
+&lt;li&gt;unbrowse-ai/unbrowse: stars: 983 → 986, issues: 252 → 1, prs: 256 → 257&lt;/li&gt;
+&lt;li&gt;microclaw/microclaw: issues: 0 → 3&lt;/li&gt;
+&lt;li&gt;mindsdb/anton: stars: 754 → 755, prs: 60 → 67&lt;/li&gt;
+&lt;li&gt;swarmclawai/swarmclaw: forks: 150 → 151, issues: 17 → 19, prs: 9 → 10&lt;/li&gt;
+&lt;li&gt;win4r/lossless-claw-enhanced: forks: 103 → 102&lt;/li&gt;
+&lt;li&gt;tang-vu/ContribAI: stars: 242 → 243&lt;/li&gt;
+&lt;li&gt;vostride/agent-qa: stars: 840 → 842&lt;/li&gt;
+&lt;li&gt;rayclaw/rayclaw: stars: 58 → 59&lt;/li&gt;
+&lt;li&gt;pinpox/opencrow: stars: 55 → 56&lt;/li&gt;
+&lt;li&gt;Array-Ventures/coworker: stars: 44 → 45&lt;/li&gt;
+&lt;li&gt;neul-labs/openclawMU: forks: 12 → 13&lt;/li&gt;
+&lt;li&gt;maruakshay/miii-cli: stars: 45 → 46&lt;/li&gt;
+&lt;li&gt;Huskyauto/VisionClaw-Agent-Public-Release: commits: 28 → 34, loc: 617584 → 623248&lt;/li&gt;
+&lt;li&gt;distrihub/distri: prs: 1 → 0, commits: 240 → 251, loc: 167428 → 168213&lt;/li&gt;
+&lt;li&gt;app-vitals/shipwright: prs: 7 → 5, commits: 6063 → 6101, loc: 358299 → 364725&lt;/li&gt;
+&lt;li&gt;pioneerdotai/pioneer: prs: 2 → 1, commits: 3548 → 3560, loc: 2338125 → 2353185&lt;/li&gt;
+&lt;li&gt;hellodk/champ: issues: 21 → 16, commits: 798 → 833, loc: 172809 → 197755&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>clawclaw update report 2026-12-17 — 35 project(s) with stats changes</title>
     <link href="https://kv-chiu.github.io/clawclaw" />
@@ -1332,13 +1376,5 @@
 &lt;li&gt;manierkendall-svg/OpenClaude-Multi-Platform: stars: 3 → 4&lt;/li&gt;
 &lt;li&gt;appssemble/agenhood: stars: 8 → 9&lt;/li&gt;
 &lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>clawclaw discover report 2026-11-16 — No changes</title>
-    <link href="https://kv-chiu.github.io/clawclaw" />
-    <id>https://github.com/kv-chiu/clawclaw/report/2026-11-16</id>
-    <updated>2026-11-16T00:00:00Z</updated>
-    <summary>No changes</summary>
-    <content type="html">&lt;p&gt;Total projects: 238&lt;/p&gt;</content>
   </entry>
 </feed>
