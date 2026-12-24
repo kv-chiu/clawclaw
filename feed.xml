@@ -5,7 +5,53 @@
   <link href="https://kv-chiu.github.io/clawclaw/feed.xml" rel="self" />
   <link href="https://github.com/kv-chiu/clawclaw" />
   <id>https://github.com/kv-chiu/clawclaw</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-24T00:00:00Z</updated>
+  <entry>
+    <title>clawclaw update report 2026-12-24 — 35 project(s) with stats changes</title>
+    <link href="https://kv-chiu.github.io/clawclaw" />
+    <id>https://github.com/kv-chiu/clawclaw/report/2026-12-24</id>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <summary>35 project(s) with stats changes</summary>
+    <content type="html">&lt;p&gt;Total projects: 238&lt;/p&gt;
+&lt;h3&gt;Stats Changes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;openclaw/openclaw: stars: 396657 → 396705, forks: 83272 → 83275, issues: 6350 → 6380, prs: 3622 → 3603, commits: 148071 → 148516&lt;/li&gt;
+&lt;li&gt;NousResearch/hermes-agent: stars: 275627 → 275873, forks: 63080 → 63236, issues: 22423 → 22544, prs: 35882 → 36138, commits: 94838 → 95179&lt;/li&gt;
+&lt;li&gt;Aider-AI/aider: stars: 50575 → 50591, forks: 5202 → 5204, issues: 1453 → 1456, prs: 622 → 625&lt;/li&gt;
+&lt;li&gt;HKUDS/nanobot: stars: 50944 → 50970, forks: 8843 → 8849, issues: 233 → 240, prs: 413 → 414, commits: 6003 → 6017, loc: 662463 → 675925&lt;/li&gt;
+&lt;li&gt;moeru-ai/airi: stars: 52548 → 52568, forks: 5316 → 5320, issues: 126 → 129, prs: 166 → 176, commits: 5428 → 5432&lt;/li&gt;
+&lt;li&gt;AstrBotDevs/AstrBot: stars: 48725 → 48777, forks: 3866 → 3873, issues: 755 → 759, prs: 618 → 615, commits: 5914 → 5918, loc: 361614 → 361981&lt;/li&gt;
+&lt;li&gt;nanocoai/nanoclaw: stars: 31347 → 31349, forks: 12534 → 12531, issues: 349 → 355, prs: 723 → 724, commits: 3259 → 3265, loc: 148841 → 150272&lt;/li&gt;
+&lt;li&gt;qwibitai/nanoclaw: stars: 31347 → 31349, forks: 12534 → 12531, issues: 349 → 355, prs: 723 → 724, commits: 3259 → 3265, loc: 148841 → 150272&lt;/li&gt;
+&lt;li&gt;chenhg5/cc-connect: stars: 16725 → 16737, forks: 1864 → 1866, prs: 232 → 235&lt;/li&gt;
+&lt;li&gt;nearai/ironclaw: stars: 12728 → 12727, forks: 1479 → 1478&lt;/li&gt;
+&lt;li&gt;1186258278/OpenClawChineseTranslation: stars: 3769 → 3768, forks: 488 → 487, commits: 364 → 365, loc: 18603 → 18915&lt;/li&gt;
+&lt;li&gt;Natively-AI-assistant/natively-cluely-ai-assistant: stars: 3581 → 3591, forks: 759 → 763, prs: 53 → 55, commits: 5484 → 5514&lt;/li&gt;
+&lt;li&gt;poco-ai/poco-claw: stars: 1357 → 1358&lt;/li&gt;
+&lt;li&gt;ComposioHQ/secure-openclaw: stars: 1196 → 1197&lt;/li&gt;
+&lt;li&gt;composio-community/secure-openclaw: stars: 1196 → 1197&lt;/li&gt;
+&lt;li&gt;SimonSchubert/Kai: stars: 1403 → 1405&lt;/li&gt;
+&lt;li&gt;grinev/opencode-telegram-bot: stars: 1407 → 1409, forks: 270 → 271, issues: 27 → 28&lt;/li&gt;
+&lt;li&gt;SafeRL-Lab/cheetahclaws: forks: 286 → 287, prs: 21 → 22&lt;/li&gt;
+&lt;li&gt;unbrowse-ai/unbrowse: stars: 998 → 999, forks: 96 → 95, prs: 4 → 5&lt;/li&gt;
+&lt;li&gt;microclaw/microclaw: forks: 144 → 145, prs: 1 → 2&lt;/li&gt;
+&lt;li&gt;mindsdb/anton: forks: 124 → 125, prs: 60 → 58&lt;/li&gt;
+&lt;li&gt;195440/nof1.ai: stars: 697 → 698&lt;/li&gt;
+&lt;li&gt;swarmclawai/swarmvault: issues: 6 → 7&lt;/li&gt;
+&lt;li&gt;QuantaAlpha/RepoMaster: forks: 72 → 71&lt;/li&gt;
+&lt;li&gt;spinabot/brigade: stars: 11390 → 11391, forks: 90 → 91&lt;/li&gt;
+&lt;li&gt;vostride/agent-qa: stars: 847 → 848, commits: 9053 → 9137, loc: 1001340 → 1009155&lt;/li&gt;
+&lt;li&gt;openlegion-ai/openlegion: stars: 131 → 132, forks: 30 → 29&lt;/li&gt;
+&lt;li&gt;adolfousier/socialcrabs: stars: 87 → 88&lt;/li&gt;
+&lt;li&gt;Miosa-osa/OSA: prs: 4 → 5&lt;/li&gt;
+&lt;li&gt;HenryZ838978/pocketclaw: stars: 39 → 40&lt;/li&gt;
+&lt;li&gt;neul-labs/openclawMU: issues: 26 → 27&lt;/li&gt;
+&lt;li&gt;phuetz/code-buddy: forks: 14 → 13, loc: 1988958 → 0&lt;/li&gt;
+&lt;li&gt;jmstajim/NanoTeams: stars: 36 → 37&lt;/li&gt;
+&lt;li&gt;app-vitals/shipwright: prs: 6 → 2, commits: 6372 → 6407, loc: 419832 → 422170&lt;/li&gt;
+&lt;li&gt;hellodk/champ: issues: 3 → 38, prs: 1 → 7, commits: 965 → 1007, loc: 242272 → 250416&lt;/li&gt;
+&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>clawclaw update report 2026-12-23 — 29 project(s) with stats changes</title>
     <link href="https://kv-chiu.github.io/clawclaw" />
@@ -1311,48 +1357,6 @@
 &lt;li&gt;pioneerdotai/pioneer: prs: 4 → 1, commits: 3243 → 3312, loc: 2372099 → 2380202&lt;/li&gt;
 &lt;li&gt;hellodk/champ: prs: 0 → 1, commits: 592 → 597, loc: 95300 → 99938&lt;/li&gt;
 &lt;li&gt;adarsh-dev001/self-healing-demo: forks: 0 → 1&lt;/li&gt;
-&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>clawclaw update report 2026-11-22 — 31 project(s) with stats changes</title>
-    <link href="https://kv-chiu.github.io/clawclaw" />
-    <id>https://github.com/kv-chiu/clawclaw/report/2026-11-22</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>31 project(s) with stats changes</summary>
-    <content type="html">&lt;p&gt;Total projects: 238&lt;/p&gt;
-&lt;h3&gt;Stats Changes&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;openclaw/openclaw: stars: 394953 → 395031, forks: 82937 → 82948, issues: 5126 → 5171, prs: 3579 → 3601, commits: 130983 → 131203&lt;/li&gt;
-&lt;li&gt;NousResearch/hermes-agent: stars: 265115 → 265321, forks: 59904 → 59976, issues: 19719 → 19825, prs: 34419 → 34394, commits: 75439 → 76041&lt;/li&gt;
-&lt;li&gt;Aider-AI/aider: stars: 50206 → 50222, forks: 5175 → 5181, prs: 553 → 560&lt;/li&gt;
-&lt;li&gt;HKUDS/nanobot: stars: 50249 → 50266, forks: 8759 → 8760, prs: 642 → 644, commits: 5394 → 5397, loc: 581631 → 581351&lt;/li&gt;
-&lt;li&gt;moeru-ai/airi: stars: 51624 → 51649, forks: 5197 → 5196, prs: 171 → 172, commits: 5147 → 5151&lt;/li&gt;
-&lt;li&gt;AstrBotDevs/AstrBot: stars: 47300 → 47333, forks: 3641 → 3651, issues: 772 → 776, prs: 518 → 528, commits: 5574 → 5576, loc: 343527 → 343534&lt;/li&gt;
-&lt;li&gt;nanocoai/nanoclaw: stars: 31134 → 31140, issues: 316 → 318, prs: 736 → 740, commits: 3206 → 3210&lt;/li&gt;
-&lt;li&gt;qwibitai/nanoclaw: stars: 31134 → 31140, issues: 316 → 318, prs: 736 → 740, commits: 3206 → 3210&lt;/li&gt;
-&lt;li&gt;chenhg5/cc-connect: stars: 16447 → 16455, forks: 1764 → 1766, issues: 229 → 215, prs: 266 → 227, commits: 1711 → 1736, loc: 232239 → 233313&lt;/li&gt;
-&lt;li&gt;nearai/ironclaw: stars: 12715 → 12716&lt;/li&gt;
-&lt;li&gt;1186258278/OpenClawChineseTranslation: stars: 3790 → 3789, prs: 5 → 4&lt;/li&gt;
-&lt;li&gt;Natively-AI-assistant/natively-cluely-ai-assistant: stars: 3355 → 3364, forks: 702 → 707, issues: 38 → 34, prs: 51 → 52, commits: 4859 → 4871&lt;/li&gt;
-&lt;li&gt;fastclaw-ai/fastclaw: forks: 236 → 237&lt;/li&gt;
-&lt;li&gt;SimonSchubert/Kai: stars: 1363 → 1365, issues: 126 → 127&lt;/li&gt;
-&lt;li&gt;grinev/opencode-telegram-bot: stars: 1371 → 1370, issues: 25 → 24, prs: 10 → 9, commits: 520 → 523, loc: 127963 → 129756&lt;/li&gt;
-&lt;li&gt;SafeRL-Lab/cheetahclaws: stars: 801 → 802, prs: 19 → 18, commits: 851 → 854, loc: 128776 → 128787&lt;/li&gt;
-&lt;li&gt;unbrowse-ai/unbrowse: stars: 940 → 941, prs: 2 → 3, commits: 98 → 109&lt;/li&gt;
-&lt;li&gt;mindsdb/anton: prs: 97 → 96&lt;/li&gt;
-&lt;li&gt;swarmclawai/swarmvault: stars: 737 → 738, forks: 87 → 86&lt;/li&gt;
-&lt;li&gt;freddy-schuetz/n8n-claw: stars: 564 → 565&lt;/li&gt;
-&lt;li&gt;spinabot/brigade: stars: 11388 → 11389, forks: 83 → 81&lt;/li&gt;
-&lt;li&gt;vostride/agent-qa: stars: 819 → 820&lt;/li&gt;
-&lt;li&gt;puremachinery/carapace: forks: 8 → 9, prs: 5 → 6&lt;/li&gt;
-&lt;li&gt;ComposioHQ/openclaw-composio: prs: 6 → 5&lt;/li&gt;
-&lt;li&gt;composio-community/openclaw-composio: prs: 6 → 5&lt;/li&gt;
-&lt;li&gt;tashfeenahmed/scallopbot: stars: 58 → 59, forks: 10 → 11&lt;/li&gt;
-&lt;li&gt;phuetz/code-buddy: stars: 51 → 52&lt;/li&gt;
-&lt;li&gt;anahata-os/anahata-asi: commits: 2464 → 2474, loc: 110689 → 110929&lt;/li&gt;
-&lt;li&gt;distrihub/distri: issues: 9 → 10, prs: 0 → 1, commits: 89 → 99, loc: 135938 → 135267&lt;/li&gt;
-&lt;li&gt;pioneerdotai/pioneer: prs: 1 → 4&lt;/li&gt;
-&lt;li&gt;hellodk/champ: commits: 581 → 592, loc: 87830 → 95300&lt;/li&gt;
 &lt;/ul&gt;</content>
   </entry>
 </feed>
